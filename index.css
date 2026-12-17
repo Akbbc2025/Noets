@@ -38,11 +38,13 @@ a:hover {
 a:active {
     color: green; /* Color when clicked */
 }
-table tr td {
-    text-align: center;
-    border: 3px solid rgb(255, 255, 255);
-    padding: 2.5px;
-    padding-bottom: 2px;
+table {
+    border-collapse: collapse;
+}
+
+tr, td {
+    padding:3px 10px;
+    border: 3px solid #8d721b;
 }
 .noborder {
     border: 0px solid #141E30;
