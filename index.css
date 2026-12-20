@@ -115,36 +115,16 @@ nav a:visited {
 }
 
 #codespace {
-    background: black;
-    color: rgb(7, 160, 7);
+    background: rgb(21,31,29);
+    color: rgb(193,236,210);
     font-family: monospace;
     width: fit-content;
-    font-size: 16px;
+    font-size: 12px;
     padding: 10px;
     border-radius: 10px;
     overflow-x: auto;
 }
 
-#codespace ol {
-    list-style-type: decimal;
-    list-style-position: outside;
-    margin: 0;
-    padding-left: 35px;
-}
-
-#codespace ol li {
-    display: list-item;
-    font-size: 16px;
-    font-family: monospace;
-    white-space: pre-wrap;
-    line-height: 1.5;
-    color: rgb(7, 160, 7);
-}
-
-#codespace ol li::marker {
-    font-size: 13px;
-    color: rgb(92, 134, 104);
-}
 .red{
     color: red !important;
 }
@@ -155,3 +135,44 @@ nav a:visited {
 ol li{
     padding:0.2px;
 }
+
+.comm {
+    color:rgb(71,99,82);
+}
+
+.imp {
+    color:rgb(166,201,222);
+}
+
+.func {
+    color:rgb(110,159,220);
+}
+
+.def {
+    color:rgb(165,140,203);
+}
+
+.mod {
+    color:rgb(252,202,0);
+}
+
+.str {
+    color:rgb(195,232,141);
+}
+
+.num {
+    color:rgb(204,136,104)
+}
+
+#cmd {
+    background: black;
+    color: white;
+    font-family: monospace;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 10px;
+    overflow-x: auto;
+    text-align: left;
+    font-size: 12px;
+}
+
