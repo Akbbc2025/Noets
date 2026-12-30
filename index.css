@@ -45,9 +45,7 @@ tr, td {
     border: 3px solid #8d721b;
     text-align: center;
 }
-.noborder {
-    border: 0px solid #141E30;
-}
+
 .head {
     font-weight: bold;
     text-decoration: underline;
@@ -114,17 +112,29 @@ nav a:visited {
     font-weight: normal;
 }
 
+.codegrid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px;
+}
+
 #codespace {
     background: rgb(21,31,29);
     color: rgb(193,236,210);
     font-family: monospace;
-    width: fit-content;
     font-size: 12px;
     padding: 10px;
+    border: 3px solid #8d721b; 
     border-radius: 10px;
+    text-align: left;
+    white-space: nowrap;
+    flex: none;                
+    max-width: 100%;
     overflow-x: auto;
+    white-space: nowrap;
+    vertical-align: top;
 }
-
 .red{
     color: red !important;
 }
@@ -142,6 +152,7 @@ ol li{
 
 .imp {
     color:rgb(166,201,222);
+    font-style: italic;
 }
 
 .func {
@@ -153,7 +164,7 @@ ol li{
 }
 
 .mod {
-    color:rgb(252,202,0);
+    color:rgb(255,203,107);
 }
 
 .str {
@@ -174,5 +185,6 @@ ol li{
     overflow-x: auto;
     text-align: left;
     font-size: 12px;
+    white-space: pre-wrap;
 }
 
